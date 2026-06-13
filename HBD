@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Kartik ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Times New Roman',sans-serif;
+}
+
+body{
+    background:maroon;
+    color:white;
+    text-align:center;
+}
+
+section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+p{
+    max-width:700px;
+    line-height:1.8;
+    font-size:1.2rem;
+}
+
+.heart{
+    font-size:4rem;
+    animation:beat 1s infinite;
+}
+
+@keyframes beat{
+    50%{transform:scale(1.2);}
+}
+
+.memory-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    margin:15px;
+    border-radius:20px;
+    width:300px;
+}
+
+.memories{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+button{
+    padding:15px 30px;
+    border:none;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    background:white;
+    color:#ff4d88;
+    margin-top:20px;
+}
+
+#surprise{
+    display:none;
+    font-size:1.5rem;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+    <div class="heart">❤️</div>
+    <h1>Happy Birthday Kartik 🎂</h1>
+    <p>
+        To the boy who makes ordinary days special,
+        today is all about celebrating you.
+    </p>
+</section>
+
+<section>
+    <p> Video For Special one ❤️</p>
+<video src="TanviHBD.mp4" controls
+width="1000" height="500" loop="4"> </video>
+</section>
+<section>
+    <h2>✨ Our Favorite Memories ✨</h2>
+
+    <div class="memories">
+
+        <div class="memory-card">
+            🌙 Late Night Talks
+            <p>
+            Last year's birthday conversation that went on forever.
+            One of my favorite memories with you.
+            </p>
+        </div>
+
+        <div class="memory-card">
+            😂 Friends Teasing You
+            <p>
+            When you visited home and your friends wouldn't stop teasing you.
+            I still smile whenever I think about it. 
+            Tell sai that I loved seeing you blush when she tease you 🥰.
+            </p>
+        </div>
+
+        <div class="memory-card">
+            💞 Twinning Outfits
+            <p>
+            Somehow we always end up matching.
+            And honestly, I love every single time it happens. 
+            Friendship day, Navratri Night, Saturday lectures, Boards First day of exam.
+            Last time we talked face to face.
+            </p>
+        </div>
+
+    </div>
+</section>
+<img 
+<section>
+    <h2>💌 A Letter For You</h2>
+
+    <p>
+        Dear Kartik,
+
+        Happy 19th Birthday.
+
+        Thank you for the laughter, the conversations,
+        the memories, and all the little moments that
+        have become my favorites.
+
+        I hope this year brings you success, happiness,
+        good health, and countless reasons to smile.
+
+        No matter where life takes us, I will always
+        treasure the memories we've created together.
+
+        Enjoy your special day. You deserve it. ❤️
+    </p>
+</section>
+<section>
+    <h2>Something that I want you share with my love 💗</h2>
+
+    <p>
+     ️ You know what you are an emotion for me
+Like,
+<br>1.  I feel happy when I think about us.🥰 </br>
+<br>2.  I feel sad when I miss you..🥺</br>
+<br>3.  I cry when I overthink our future..🥲</br>
+<br>4.  I feel worried when you don't take care of yourself..😥</br>
+<br>5.  I feel angry when you text me then go offline and again text me in 4-5 min then again offline..😓</br>
+<br>6.  I feel scared to lose you..😖</br>
+<br>7.  I feel jealous when you are more friendly towards other classmates than me and offc gautami also idc even if she is your so called friend i hate that but I can't share my opinions 😤 .....</br>
+<br>8.  I feel grateful that you chose to text me rather than blocking me..💖</br>
+<br>9.  I sleep peacefully cause I know you will come to meet me in my dreams..💘</br>
+<br>10.  I feel anxious whenever you are around me..🙈</br>
+<br>11.  Sometimes I am just confused regarding our friendship. What is even our actual relation?🤔</br>
+<br>12.  I feel surprised when you talk openly cause it's rare that you open up about your feelings explaining everything to me.😳
+<br>13.  I love when you actually tell me everything about your day in detail. It makes me feel that I am really someone that you want to talk with, when you text me when I am thinking about you and just post your pictures.🤗</br>
+<br>14.  I enjoy your company and feel joyful with you.🫠</br>
+<br>15.  Even I have a guilt that it would have been not so much awkward if I would have first made you my friend and then tell you about my feelings. From that time I know that makes you feel awkward around me. 😶‍🌫️</br>
+<br>16. When you are around me I feel so shy and nervous that my hands start to shiver like crazy and my heart doesn't know how fast it beats. It's so crazy that I don't even know how to control it. I always take support of gopal, prachiti or mrunali when you are around only they know how badly I shiver. Once you audio call me that time I was home alone hearing your voice made my heartbeats go out of control it's insane. I know it's hard for you to believe this but trust me it's true......💕</br>
+<br>17. I just want to pray that no matter what the situation would come. I want to be with you as someone in your life. I don't want to label the relation as friends as lovers or anything just someone who chooses you above herself.💌
+<br>18. Some days I do get upset thinking that maybe one day you will get bored of me and leave me because I ask you lots of questions. I ask you questions just so that we could talk because I know if I won't text you then you will also not text me. It has become your habit now. ❤️‍🩹</br>
+<br>19. Always trying to approach you first has become my habit. For example I know that even if you woke up before me you will wish me good morning after when I text you. So as I open my eyes I go to your dm and text you. You are my first thought that comes in my mind.💝</br>
+<br>20. I love you the same I used to from the beginning. It's never the less. I will always be there to confront you. Take care of you. You can never think that you are alone cause whenever you need me I will there for you. You can share any thought everything without thinking that I will judge you and all. And I know that you don't want to lose me as friend the reason you are holding on to and texting me but that's you opinion and I respect that. I am happy at least I have you to talk with me.❤️ I will always Love you My Panda 🐼💗</br>
+
+    </p>
+</section>
+<section>
+    <h2>🎁 One Last Surprise</h2>
+
+    <button onclick="showMessage()">
+        Click Here ❤️
+    </button>
+
+    <div id="surprise">
+        You are one of the best things that happened to me.
+        Happy Birthday, Kartik🐼. I Love You.I Really Do. 🎂✨
+    </div>
+</section>
+
+<script>
+function showMessage(){
+    document.getElementById("surprise").style.display="block";
+}
+</script>
+
+</body>
+</html>
